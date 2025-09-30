@@ -1,0 +1,19 @@
+# BloodHound Usernames List
+# Generated: 2025-09-30 10:03:31
+# Total Users: 16
+
+L.Bianchi_adm
+gMSA01$
+C.Neri_adm
+svc_ark
+svc_sql
+svc_ldap
+P.Rosa
+C.Neri
+G.Viola
+L.Bianchi
+Administrator
+R.Verdi
+Guest
+krbtgt
+M.Rossi

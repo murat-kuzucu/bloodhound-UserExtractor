@@ -1,0 +1,261 @@
+BloodHound Users - Detailed Report
+Generated: 2025-09-30 10:03:31
+Total Users: 16
+================================================================================
+
+User #1
+Name: NT AUTHORITY@VINTAGE.HTB
+SAM Account Name: N/A
+Domain: VINTAGE.HTB
+Enabled: N/A
+Object Identifier: VINTAGE.HTB-S-1-5-20
+Distinguished Name: N/A
+Description: N/A
+Email: N/A
+Admin Count: False
+Password Never Expires: N/A
+Last Logon: N/A
+Last Logon Timestamp: N/A
+Password Last Set: N/A
+--------------------------------------------------------------------------------
+
+User #2
+Name: L.BIANCHI_ADM@VINTAGE.HTB
+SAM Account Name: L.Bianchi_adm
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1141
+Distinguished Name: CN=L.BIANCHI_ADM,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: True
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: 1717846937
+Password Last Set: 1732621230
+--------------------------------------------------------------------------------
+
+User #3
+Name: GMSA01$@VINTAGE.HTB
+SAM Account Name: gMSA01$
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1107
+Distinguished Name: CN=GMSA01,CN=MANAGED SERVICE ACCOUNTS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: False
+Last Logon: 1717832717
+Last Logon Timestamp: 1717616704
+Password Last Set: 1717584108
+--------------------------------------------------------------------------------
+
+User #4
+Name: C.NERI_ADM@VINTAGE.HTB
+SAM Account Name: C.Neri_adm
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1140
+Distinguished Name: CN=C.NERI_ADM,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 1717769171
+Last Logon Timestamp: 1717768946
+Password Last Set: 1717757654
+--------------------------------------------------------------------------------
+
+User #5
+Name: SVC_ARK@VINTAGE.HTB
+SAM Account Name: svc_ark
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1136
+Distinguished Name: CN=SVC_ARK,OU=PRE-MIGRATION,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717681527
+--------------------------------------------------------------------------------
+
+User #6
+Name: SVC_SQL@VINTAGE.HTB
+SAM Account Name: svc_sql
+Domain: VINTAGE.HTB
+Enabled: False
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1134
+Distinguished Name: CN=SVC_SQL,OU=PRE-MIGRATION,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1759213926
+--------------------------------------------------------------------------------
+
+User #7
+Name: SVC_LDAP@VINTAGE.HTB
+SAM Account Name: svc_ldap
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1135
+Distinguished Name: CN=SVC_LDAP,OU=PRE-MIGRATION,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717681527
+--------------------------------------------------------------------------------
+
+User #8
+Name: P.ROSA@VINTAGE.HTB
+SAM Account Name: P.Rosa
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1116
+Distinguished Name: CN=P.ROSA,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 1759214276
+Last Logon Timestamp: 1759213768
+Password Last Set: 1730896036
+--------------------------------------------------------------------------------
+
+User #9
+Name: C.NERI@VINTAGE.HTB
+SAM Account Name: C.Neri
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1115
+Distinguished Name: CN=C.NERI,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 1717851075
+Last Logon Timestamp: 1717621728
+Password Last Set: 1717621693
+--------------------------------------------------------------------------------
+
+User #10
+Name: G.VIOLA@VINTAGE.HTB
+SAM Account Name: G.Viola
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1114
+Distinguished Name: CN=G.VIOLA,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717594268
+--------------------------------------------------------------------------------
+
+User #11
+Name: L.BIANCHI@VINTAGE.HTB
+SAM Account Name: L.Bianchi
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1113
+Distinguished Name: CN=L.BIANCHI,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717594268
+--------------------------------------------------------------------------------
+
+User #12
+Name: ADMINISTRATOR@VINTAGE.HTB
+SAM Account Name: Administrator
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-500
+Distinguished Name: CN=ADMINISTRATOR,CN=USERS,DC=VINTAGE,DC=HTB
+Description: Built-in account for administering the computer/domain
+Email: None
+Admin Count: True
+Password Never Expires: True
+Last Logon: 1759213921
+Last Logon Timestamp: 1759212894
+Password Last Set: 1717846494
+--------------------------------------------------------------------------------
+
+User #13
+Name: R.VERDI@VINTAGE.HTB
+SAM Account Name: R.Verdi
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1112
+Distinguished Name: CN=R.VERDI,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717594268
+--------------------------------------------------------------------------------
+
+User #14
+Name: GUEST@VINTAGE.HTB
+SAM Account Name: Guest
+Domain: VINTAGE.HTB
+Enabled: False
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-501
+Distinguished Name: CN=GUEST,CN=USERS,DC=VINTAGE,DC=HTB
+Description: Built-in account for guest access to the computer/domain
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 1717746760
+Last Logon Timestamp: 1717659985
+Password Last Set: 1731507413
+--------------------------------------------------------------------------------
+
+User #15
+Name: KRBTGT@VINTAGE.HTB
+SAM Account Name: krbtgt
+Domain: VINTAGE.HTB
+Enabled: False
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-502
+Distinguished Name: CN=KRBTGT,CN=USERS,DC=VINTAGE,DC=HTB
+Description: Key Distribution Center Service Account
+Email: None
+Admin Count: True
+Password Never Expires: False
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717583255
+--------------------------------------------------------------------------------
+
+User #16
+Name: M.ROSSI@VINTAGE.HTB
+SAM Account Name: M.Rossi
+Domain: VINTAGE.HTB
+Enabled: True
+Object Identifier: S-1-5-21-4024337825-2033394866-2055507597-1111
+Distinguished Name: CN=M.ROSSI,CN=USERS,DC=VINTAGE,DC=HTB
+Description: None
+Email: None
+Admin Count: False
+Password Never Expires: True
+Last Logon: 0
+Last Logon Timestamp: -1
+Password Last Set: 1717594268
+--------------------------------------------------------------------------------
+
